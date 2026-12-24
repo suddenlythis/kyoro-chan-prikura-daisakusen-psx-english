@@ -1,0 +1,13 @@
+Kyoro-chan's Purikura Mission (PS1) - English translation v1.0 - SHA-1 checksums
+
+The release download
+a6df38137b1b7ddca8ff0fae002aef5a6ebe504b  KyoroChanPrikuraDaisakusen-EN-v1.0.zip
+
+Files inside the zip
+44ff856d2ceeb0b87c9adc284b02dbfbb0def9dd  KyoroChanPrikuraDaisakusen-EN-v1.0.xdelta
+
+Your original files
+458deec60afb6101fb95ed392b59bb9041c74e00  Kyoro-chan no Prikura Daisakusen (Japan).bin
+
+After patching
+f19271bf15f8a157a305993881fb2504ab143174  Kyoro-chan no Prikura Daisakusen (English).bin
